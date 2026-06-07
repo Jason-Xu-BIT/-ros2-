@@ -1,0 +1,17 @@
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/lib/yolo11_onnx_infer/yolo11_onnx_infer_node
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/launch/cone_pipeline.launch.py
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/package_run_dependencies/yolo11_onnx_infer
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/parent_prefix_path/yolo11_onnx_infer
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/ament_prefix_path.sh
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/ament_prefix_path.dsv
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/path.sh
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/path.dsv
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.bash
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.sh
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.zsh
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.dsv
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/package.dsv
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/packages/yolo11_onnx_infer
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/cmake/yolo11_onnx_inferConfig.cmake
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/cmake/yolo11_onnx_inferConfig-version.cmake
+/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/package.xml

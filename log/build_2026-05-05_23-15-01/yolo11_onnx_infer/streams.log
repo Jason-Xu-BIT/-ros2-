@@ -1,0 +1,65 @@
+[0.008s] Invoking command in '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/xuliangchao/ros2_ws/src/yolo11_onnx_infer -DCMAKE_INSTALL_PREFIX=/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer
+[0.109s] -- The C compiler identification is GNU 11.4.0
+[0.483s] -- The CXX compiler identification is GNU 11.4.0
+[0.750s] -- Detecting C compiler ABI info
+[0.849s] -- Detecting C compiler ABI info - done
+[0.853s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.853s] -- Detecting C compile features
+[0.853s] -- Detecting C compile features - done
+[0.855s] -- Detecting CXX compiler ABI info
+[0.939s] -- Detecting CXX compiler ABI info - done
+[0.942s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.943s] -- Detecting CXX compile features
+[0.943s] -- Detecting CXX compile features - done
+[0.944s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.030s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.076s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.155s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.157s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.160s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.166s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.173s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.193s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.194s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.959s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.789s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.332s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.336s] -- Looking for pthread.h
+[4.431s] -- Looking for pthread.h - found
+[4.431s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.520s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.521s] -- Found Threads: TRUE  
+[4.548s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[4.564s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[4.571s] -- Found OpenCV: /usr (found version "4.5.4") 
+[4.610s] -- Configuring done
+[4.617s] -- Generating done
+[4.619s] -- Build files have been written to: /home/xuliangchao/ros2_ws/build/yolo11_onnx_infer
+[4.628s] Invoked command in '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/xuliangchao/ros2_ws/src/yolo11_onnx_infer -DCMAKE_INSTALL_PREFIX=/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer
+[4.629s] Invoking command in '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xuliangchao/ros2_ws/build/yolo11_onnx_infer -- -j20 -l20
+[4.658s] [ 50%] [32mBuilding CXX object CMakeFiles/yolo11_onnx_infer_node.dir/src/yolo11_onnx_infer_node.cpp.o[0m
+[8.785s] [100%] [32m[1mLinking CXX executable yolo11_onnx_infer_node[0m
+[9.143s] [100%] Built target yolo11_onnx_infer_node
+[9.150s] Invoked command in '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xuliangchao/ros2_ws/build/yolo11_onnx_infer -- -j20 -l20
+[9.156s] Invoking command in '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xuliangchao/ros2_ws/build/yolo11_onnx_infer
+[9.159s] -- Install configuration: ""
+[9.160s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/lib/yolo11_onnx_infer/yolo11_onnx_infer_node
+[9.161s] -- Set runtime path of "/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/lib/yolo11_onnx_infer/yolo11_onnx_infer_node" to ""
+[9.161s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/launch
+[9.161s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/launch/cone_pipeline.launch.py
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/package_run_dependencies/yolo11_onnx_infer
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/parent_prefix_path/yolo11_onnx_infer
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/ament_prefix_path.sh
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/ament_prefix_path.dsv
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/path.sh
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/path.dsv
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.bash
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.sh
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.zsh
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.dsv
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/package.dsv
+[9.162s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/packages/yolo11_onnx_infer
+[9.163s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/cmake/yolo11_onnx_inferConfig.cmake
+[9.163s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/cmake/yolo11_onnx_inferConfig-version.cmake
+[9.163s] -- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/package.xml
+[9.164s] Invoked command in '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xuliangchao/ros2_ws/build/yolo11_onnx_infer

@@ -1,0 +1,4 @@
+source;share/yolo11_onnx_infer/local_setup.bash
+source;share/yolo11_onnx_infer/local_setup.dsv
+source;share/yolo11_onnx_infer/local_setup.sh
+source;share/yolo11_onnx_infer/local_setup.zsh

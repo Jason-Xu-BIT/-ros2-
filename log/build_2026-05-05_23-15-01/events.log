@@ -1,0 +1,164 @@
+[0.000000] (-) TimerEvent: {}
+[0.000861] (yolo11_onnx_infer) JobQueued: {'identifier': 'yolo11_onnx_infer', 'dependencies': OrderedDict()}
+[0.000892] (yolo11_onnx_infer) JobStarted: {'identifier': 'yolo11_onnx_infer'}
+[0.005515] (yolo11_onnx_infer) JobProgress: {'identifier': 'yolo11_onnx_infer', 'progress': 'cmake'}
+[0.007402] (yolo11_onnx_infer) Command: {'cmd': ['/usr/bin/cmake', '/home/xuliangchao/ros2_ws/src/yolo11_onnx_infer', '-DCMAKE_INSTALL_PREFIX=/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer'], 'cwd': '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer', 'env': OrderedDict([('USER', 'xuliangchao'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/onnxruntime-1.20.0/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/xuliangchao'), ('OLDPWD', '/mnt/c/Windows'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'xuliangchao'), ('NAME', 'Watanabe'), ('WSL_INTEROP', '/run/WSL/323222_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xuliangchao/.local/bin:/home/xuliangchao/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Windows/system32:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/Polyspace/R2021a/bin:/mnt/c/Program Files/Microsoft SQL Server/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Users/80669/.local/bin:/mnt/d/新建文件夹 (2)/Scripts/:/mnt/d/新建文件夹 (2)/:/mnt/d/新建文件夹/Scripts/:/mnt/d/新建文件夹/:/mnt/c/Users/80669/AppData/Local/Programs/Python/Python314/Scripts/:/mnt/c/Users/80669/AppData/Local/Programs/Python/Python314/:/mnt/c/Users/80669/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/80669/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/d/新建文件夹 (3)/新建文件夹/PyCharm 2026.1/bin:/mnt/c/Users/80669/.dotnet/tools:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.099803] (-) TimerEvent: {}
+[0.110155] (yolo11_onnx_infer) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199939] (-) TimerEvent: {}
+[0.300354] (-) TimerEvent: {}
+[0.400772] (-) TimerEvent: {}
+[0.483786] (yolo11_onnx_infer) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.500872] (-) TimerEvent: {}
+[0.601178] (-) TimerEvent: {}
+[0.701484] (-) TimerEvent: {}
+[0.750982] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.801589] (-) TimerEvent: {}
+[0.850188] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.853838] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.854031] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.854178] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.855602] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.901701] (-) TimerEvent: {}
+[0.940125] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.943271] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.943390] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.943638] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.944808] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.001839] (-) TimerEvent: {}
+[1.030939] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.077030] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.101956] (-) TimerEvent: {}
+[1.156084] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.157782] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.161306] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.166732] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.173340] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.193895] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.194705] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.202071] (-) TimerEvent: {}
+[1.302394] (-) TimerEvent: {}
+[1.402825] (-) TimerEvent: {}
+[1.503143] (-) TimerEvent: {}
+[1.603483] (-) TimerEvent: {}
+[1.703829] (-) TimerEvent: {}
+[1.804269] (-) TimerEvent: {}
+[1.904714] (-) TimerEvent: {}
+[1.959704] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[2.004857] (-) TimerEvent: {}
+[2.105083] (-) TimerEvent: {}
+[2.205360] (-) TimerEvent: {}
+[2.305686] (-) TimerEvent: {}
+[2.406040] (-) TimerEvent: {}
+[2.506291] (-) TimerEvent: {}
+[2.606636] (-) TimerEvent: {}
+[2.707032] (-) TimerEvent: {}
+[2.790118] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[2.807121] (-) TimerEvent: {}
+[2.907376] (-) TimerEvent: {}
+[3.007700] (-) TimerEvent: {}
+[3.107960] (-) TimerEvent: {}
+[3.208257] (-) TimerEvent: {}
+[3.308539] (-) TimerEvent: {}
+[3.408904] (-) TimerEvent: {}
+[3.509249] (-) TimerEvent: {}
+[3.609488] (-) TimerEvent: {}
+[3.709792] (-) TimerEvent: {}
+[3.810163] (-) TimerEvent: {}
+[3.910527] (-) TimerEvent: {}
+[4.010831] (-) TimerEvent: {}
+[4.111149] (-) TimerEvent: {}
+[4.211537] (-) TimerEvent: {}
+[4.311774] (-) TimerEvent: {}
+[4.333082] (yolo11_onnx_infer) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.336578] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[4.411894] (-) TimerEvent: {}
+[4.431741] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[4.432053] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.512045] (-) TimerEvent: {}
+[4.521029] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[4.521824] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.549171] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[4.563980] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[4.571581] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") \n'}
+[4.610772] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.612074] (-) TimerEvent: {}
+[4.617926] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Generating done\n'}
+[4.620193] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Build files have been written to: /home/xuliangchao/ros2_ws/build/yolo11_onnx_infer\n'}
+[4.628300] (yolo11_onnx_infer) CommandEnded: {'returncode': 0}
+[4.629477] (yolo11_onnx_infer) JobProgress: {'identifier': 'yolo11_onnx_infer', 'progress': 'build'}
+[4.629508] (yolo11_onnx_infer) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer', '--', '-j20', '-l20'], 'cwd': '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer', 'env': OrderedDict([('USER', 'xuliangchao'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/onnxruntime-1.20.0/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/xuliangchao'), ('OLDPWD', '/mnt/c/Windows'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'xuliangchao'), ('NAME', 'Watanabe'), ('WSL_INTEROP', '/run/WSL/323222_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xuliangchao/.local/bin:/home/xuliangchao/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Windows/system32:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/Polyspace/R2021a/bin:/mnt/c/Program Files/Microsoft SQL Server/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Users/80669/.local/bin:/mnt/d/新建文件夹 (2)/Scripts/:/mnt/d/新建文件夹 (2)/:/mnt/d/新建文件夹/Scripts/:/mnt/d/新建文件夹/:/mnt/c/Users/80669/AppData/Local/Programs/Python/Python314/Scripts/:/mnt/c/Users/80669/AppData/Local/Programs/Python/Python314/:/mnt/c/Users/80669/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/80669/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/d/新建文件夹 (3)/新建文件夹/PyCharm 2026.1/bin:/mnt/c/Users/80669/.dotnet/tools:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[4.658486] (yolo11_onnx_infer) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/yolo11_onnx_infer_node.dir/src/yolo11_onnx_infer_node.cpp.o\x1b[0m\n'}
+[4.712155] (-) TimerEvent: {}
+[4.812440] (-) TimerEvent: {}
+[4.912737] (-) TimerEvent: {}
+[5.013054] (-) TimerEvent: {}
+[5.113341] (-) TimerEvent: {}
+[5.213639] (-) TimerEvent: {}
+[5.313919] (-) TimerEvent: {}
+[5.414229] (-) TimerEvent: {}
+[5.514519] (-) TimerEvent: {}
+[5.614829] (-) TimerEvent: {}
+[5.715091] (-) TimerEvent: {}
+[5.815348] (-) TimerEvent: {}
+[5.915704] (-) TimerEvent: {}
+[6.016014] (-) TimerEvent: {}
+[6.116337] (-) TimerEvent: {}
+[6.216644] (-) TimerEvent: {}
+[6.316983] (-) TimerEvent: {}
+[6.417248] (-) TimerEvent: {}
+[6.517558] (-) TimerEvent: {}
+[6.617859] (-) TimerEvent: {}
+[6.718211] (-) TimerEvent: {}
+[6.818489] (-) TimerEvent: {}
+[6.918827] (-) TimerEvent: {}
+[7.019121] (-) TimerEvent: {}
+[7.119363] (-) TimerEvent: {}
+[7.219679] (-) TimerEvent: {}
+[7.319986] (-) TimerEvent: {}
+[7.420284] (-) TimerEvent: {}
+[7.520545] (-) TimerEvent: {}
+[7.620866] (-) TimerEvent: {}
+[7.721241] (-) TimerEvent: {}
+[7.821509] (-) TimerEvent: {}
+[7.921771] (-) TimerEvent: {}
+[8.022083] (-) TimerEvent: {}
+[8.122393] (-) TimerEvent: {}
+[8.222684] (-) TimerEvent: {}
+[8.322978] (-) TimerEvent: {}
+[8.423270] (-) TimerEvent: {}
+[8.523518] (-) TimerEvent: {}
+[8.623830] (-) TimerEvent: {}
+[8.724111] (-) TimerEvent: {}
+[8.785707] (yolo11_onnx_infer) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable yolo11_onnx_infer_node\x1b[0m\n'}
+[8.824216] (-) TimerEvent: {}
+[8.924498] (-) TimerEvent: {}
+[9.024893] (-) TimerEvent: {}
+[9.125365] (-) TimerEvent: {}
+[9.143915] (yolo11_onnx_infer) StdoutLine: {'line': b'[100%] Built target yolo11_onnx_infer_node\n'}
+[9.150411] (yolo11_onnx_infer) CommandEnded: {'returncode': 0}
+[9.151015] (yolo11_onnx_infer) JobProgress: {'identifier': 'yolo11_onnx_infer', 'progress': 'install'}
+[9.156137] (yolo11_onnx_infer) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer'], 'cwd': '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer', 'env': OrderedDict([('USER', 'xuliangchao'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/onnxruntime-1.20.0/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/xuliangchao'), ('OLDPWD', '/mnt/c/Windows'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'xuliangchao'), ('NAME', 'Watanabe'), ('WSL_INTEROP', '/run/WSL/323222_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xuliangchao/.local/bin:/home/xuliangchao/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Windows/system32:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/Polyspace/R2021a/bin:/mnt/c/Program Files/Microsoft SQL Server/170/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Users/80669/.local/bin:/mnt/d/新建文件夹 (2)/Scripts/:/mnt/d/新建文件夹 (2)/:/mnt/d/新建文件夹/Scripts/:/mnt/d/新建文件夹/:/mnt/c/Users/80669/AppData/Local/Programs/Python/Python314/Scripts/:/mnt/c/Users/80669/AppData/Local/Programs/Python/Python314/:/mnt/c/Users/80669/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/80669/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/d/新建文件夹 (3)/新建文件夹/PyCharm 2026.1/bin:/mnt/c/Users/80669/.dotnet/tools:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/xuliangchao/ros2_ws/build/yolo11_onnx_infer'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[9.160107] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.160845] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/lib/yolo11_onnx_infer/yolo11_onnx_infer_node\n'}
+[9.161501] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Set runtime path of "/home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/lib/yolo11_onnx_infer/yolo11_onnx_infer_node" to ""\n'}
+[9.161784] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/launch\n'}
+[9.161987] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/launch/cone_pipeline.launch.py\n'}
+[9.162375] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/package_run_dependencies/yolo11_onnx_infer\n'}
+[9.162521] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/parent_prefix_path/yolo11_onnx_infer\n'}
+[9.162737] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/ament_prefix_path.sh\n'}
+[9.162841] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/ament_prefix_path.dsv\n'}
+[9.162910] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/path.sh\n'}
+[9.162956] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/environment/path.dsv\n'}
+[9.163016] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.bash\n'}
+[9.163047] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.sh\n'}
+[9.163072] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.zsh\n'}
+[9.163122] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/local_setup.dsv\n'}
+[9.163151] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/package.dsv\n'}
+[9.163330] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/ament_index/resource_index/packages/yolo11_onnx_infer\n'}
+[9.163443] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/cmake/yolo11_onnx_inferConfig.cmake\n'}
+[9.163526] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/cmake/yolo11_onnx_inferConfig-version.cmake\n'}
+[9.163640] (yolo11_onnx_infer) StdoutLine: {'line': b'-- Installing: /home/xuliangchao/ros2_ws/install/yolo11_onnx_infer/share/yolo11_onnx_infer/package.xml\n'}
+[9.165029] (yolo11_onnx_infer) CommandEnded: {'returncode': 0}
+[9.173880] (yolo11_onnx_infer) JobEnded: {'identifier': 'yolo11_onnx_infer', 'rc': 0}
+[9.174323] (-) EventReactorShutdown: {}

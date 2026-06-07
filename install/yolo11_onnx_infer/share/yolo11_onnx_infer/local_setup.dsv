@@ -1,0 +1,2 @@
+source;share/yolo11_onnx_infer/environment/ament_prefix_path.sh
+source;share/yolo11_onnx_infer/environment/path.sh
